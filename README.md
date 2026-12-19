@@ -17,6 +17,18 @@ uv tool install git+https://github.com/h0w2sleep/figlet_viewer.git
 figlet-viewer
 ```
 
+## Update
+
+```
+uv tool upgrade figlet-viewer
+```
+
+## Remove
+
+```
+uv tool uninstall figlet-viewer
+```
+
 ## Screenshots
 
 ![screenshot1](assets/screen1.png)
