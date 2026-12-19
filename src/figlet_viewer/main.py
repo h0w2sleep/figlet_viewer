@@ -212,7 +212,7 @@ class FigletView(App):
                 pass
 
 
-if __name__ == '__main__':
+def main():
     parser = argparse.ArgumentParser(description='pyfiglet fonts reader')
 
     parser.add_argument(
@@ -225,3 +225,7 @@ if __name__ == '__main__':
 
     app = FigletView(args.text)
     app.run()
+
+
+if __name__ == '__main__':
+    main()
